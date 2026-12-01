@@ -25,9 +25,9 @@
     "date": "2026-09-01",
     "season": "ASO",
     "year": 2026,
-    "roni": 1.97
+    "roni": 2.01
   },
   "number_of_records": 921,
-  "retrieved_utc": "2026-11-30T13:51:18.802451+00:00",
-  "source_sha256": "1297887f581b6190e459cbbf8bdec9a703ff65c1a229e2de4dd94285254f35c8"
+  "retrieved_utc": "2026-12-01T21:17:17.474560+00:00",
+  "source_sha256": "e7aa56a9c7e0cc9d00ea94ab7cf4f8c8649b48529c6e3687f7fe5d982b1ca71b"
 }
