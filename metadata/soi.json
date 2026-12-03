@@ -23,12 +23,12 @@
     "soi": 1.5
   },
   "last_record": {
-    "date": "2026-10-01",
+    "date": "2026-11-01",
     "year": 2026,
-    "month": 10,
+    "month": 11,
     "soi": -1.1
   },
-  "number_of_records": 910,
-  "retrieved_utc": "2026-12-01T21:17:19.610602+00:00",
-  "source_sha256": "ab5ad574dcb13e58dceb303ca86f70e707f84f0a310b42317f42ca932b01f8d4"
+  "number_of_records": 911,
+  "retrieved_utc": "2026-12-03T02:28:36.858008+00:00",
+  "source_sha256": "e0357875a48152e99a9f27f8bac297c048f8e4b91d90b794cb191aa1351438d2"
 }
