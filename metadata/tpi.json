@@ -24,12 +24,12 @@
     "tpi": 0.356
   },
   "last_record": {
-    "date": "2026-10-01",
+    "date": "2026-11-01",
     "year": 2026,
-    "month": 10,
-    "tpi": 1.277
+    "month": 11,
+    "tpi": 1.608
   },
-  "number_of_records": 2074,
-  "retrieved_utc": "2026-12-04T04:25:38.730082+00:00",
-  "source_sha256": "ea19d94cfd94d47bce86537fd1df92b8d6bc940689d0fbcfc951159e47dc0df8"
+  "number_of_records": 2075,
+  "retrieved_utc": "2026-12-05T12:05:34.116834+00:00",
+  "source_sha256": "3ad47dd554dc7d82d093a55e3de230c475c8cdb05696ef3386e087eb56bcc7d9"
 }
