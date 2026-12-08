@@ -25,13 +25,13 @@
     "mei": 0.46
   },
   "last_record": {
-    "date": "2026-10-01",
+    "date": "2026-11-01",
     "year": 2026,
-    "month": 10,
-    "season": "SO",
-    "mei": 2.53
+    "month": 11,
+    "season": "ON",
+    "mei": 2.63
   },
-  "number_of_records": 574,
-  "retrieved_utc": "2026-12-07T13:38:50.397455+00:00",
-  "source_sha256": "22e6386305d55ac67f76a96967ed850eab9f7b2d54ca23640a617cbb6278307a"
+  "number_of_records": 575,
+  "retrieved_utc": "2026-12-08T14:33:54.265733+00:00",
+  "source_sha256": "9a41b2d6b1c923600628fdc570f656c37515296e2347b909bff5b21b55647960"
 }

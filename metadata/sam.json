@@ -21,15 +21,15 @@
     "sam": -1.5563026666641235
   },
   "last_record": {
-    "date": "2026-12-04",
-    "sam": -0.9257851239393413
+    "date": "2026-12-06",
+    "sam": -0.8201102103139303
   },
-  "number_of_records": 17505,
+  "number_of_records": 17507,
   "missing_calendar_days": 0,
   "missing_value_count": 1,
   "missing_value_dates": [
     "2003-04-30"
   ],
-  "retrieved_utc": "2026-12-07T13:38:49.092873+00:00",
-  "source_sha256": "58c6e5deb988927900fb79224bf93b312517869c9239d9b1675550c823f7c070"
+  "retrieved_utc": "2026-12-08T14:33:53.305660+00:00",
+  "source_sha256": "d1e02b105df056b59c53a549860f6652f825ac156bd62de462f3823d997b3c24"
 }
