@@ -131262,41 +131262,51 @@
   {
     "date": "2026-12-09",
     "hour_utc": 0,
-    "romi_pc1": 0.17566,
-    "romi_pc2": -1.25377,
-    "phase_space_x": -1.25377,
-    "phase_space_y": -0.17566,
+    "romi_pc1": 0.13672,
+    "romi_pc2": -1.22897,
+    "phase_space_x": -1.22897,
+    "phase_space_y": -0.13672,
     "phase": 1,
-    "amplitude": 1.26602
+    "amplitude": 1.23655
   },
   {
     "date": "2026-12-10",
     "hour_utc": 0,
-    "romi_pc1": 0.2115,
-    "romi_pc2": -1.25023,
-    "phase_space_x": -1.25023,
-    "phase_space_y": -0.2115,
+    "romi_pc1": 0.16239,
+    "romi_pc2": -1.22225,
+    "phase_space_x": -1.22225,
+    "phase_space_y": -0.16239,
     "phase": 1,
-    "amplitude": 1.268
+    "amplitude": 1.23299
   },
   {
     "date": "2026-12-11",
     "hour_utc": 0,
-    "romi_pc1": 0.24205,
-    "romi_pc2": -1.23556,
-    "phase_space_x": -1.23556,
-    "phase_space_y": -0.24205,
+    "romi_pc1": 0.18217,
+    "romi_pc2": -1.20517,
+    "phase_space_x": -1.20517,
+    "phase_space_y": -0.18217,
     "phase": 1,
-    "amplitude": 1.25905
+    "amplitude": 1.21886
   },
   {
     "date": "2026-12-12",
     "hour_utc": 0,
-    "romi_pc1": 0.20939,
-    "romi_pc2": -1.20976,
-    "phase_space_x": -1.20976,
-    "phase_space_y": -0.20939,
+    "romi_pc1": 0.1473,
+    "romi_pc2": -1.1781,
+    "phase_space_x": -1.1781,
+    "phase_space_y": -0.1473,
     "phase": 1,
-    "amplitude": 1.22775
+    "amplitude": 1.18727
+  },
+  {
+    "date": "2026-12-13",
+    "hour_utc": 0,
+    "romi_pc1": 0.1796,
+    "romi_pc2": -1.21355,
+    "phase_space_x": -1.21355,
+    "phase_space_y": -0.1796,
+    "phase": 1,
+    "amplitude": 1.22677
   }
 ]
