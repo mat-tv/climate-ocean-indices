@@ -143413,5 +143413,14 @@
     "extent": 8.145,
     "climatology_1981_2010": 9.732,
     "anomaly": -1.587
+  },
+  {
+    "date": "2026-12-19",
+    "year": 2026,
+    "month": 12,
+    "day": 19,
+    "extent": 7.783,
+    "climatology_1981_2010": 9.48,
+    "anomaly": -1.697
   }
 ]
