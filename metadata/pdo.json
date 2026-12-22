@@ -46,7 +46,7 @@
     "PDO from Ensemble SST",
     "https://psl.noaa.gov//pdo/",
     "Using EOF from 1920 to 2014 for N Pacific (see webpage)",
-    "Date produced Dec 20 2026",
+    "Date produced Dec 21 2026",
     "SST interpolated to a 2x2 grid",
     "Datasets used COBE2-SST HADISST1.1 NOAA ERSSTV6"
   ],
@@ -58,6 +58,6 @@
     "usage_url": "https://www.psl.noaa.gov/disclaimer/"
   },
   "citation": "Newman, M., Alexander, M. A., Ault, T. R., Cobb, K. M., Deser, C., Di Lorenzo, E., Mantua, N., Miller, A. J., Minobe, S., Nakamura, H., Schneider, N., Vimont, D. J., Phillips, A. S., Scott, J. D., and Smith, C. A. (2016): The Pacific Decadal Oscillation, Revisited. Journal of Climate, 29, 4399-4427.",
-  "retrieved_utc": "2026-12-21T10:44:07.834460+00:00",
-  "source_sha256": "e1a2634a8df1ed2456ae3e30e531c11aada72dfde5cdb6fe675e7ca7735a1fd0"
+  "retrieved_utc": "2026-12-22T10:22:30.405291+00:00",
+  "source_sha256": "b81ab244cdb13cb2f06cec17b0c2c7a59447a6ac6cce0a60512e4aac2cebd616"
 }
