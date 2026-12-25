@@ -34,18 +34,18 @@
     "anomaly": -0.057
   },
   "last_record": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "year": 2026,
     "month": 12,
-    "day": 22,
-    "extent": 7.097,
-    "climatology_1981_2010": 8.835,
-    "anomaly": -1.738
+    "day": 23,
+    "extent": 6.902,
+    "climatology_1981_2010": 8.631,
+    "anomaly": -1.729
   },
-  "number_of_records": 15939,
-  "retrieved_utc": "2026-12-24T10:31:15.241687+00:00",
+  "number_of_records": 15940,
+  "retrieved_utc": "2026-12-25T10:41:39.300509+00:00",
   "source_sha256": {
-    "sea_ice": "3dd7a50ace297096112ffd9a72b0b5d332a5481cb5774d9425b5e8a380ae3107",
+    "sea_ice": "be92d32380fafe67739c1899587ca3958d5636f1bb5588b866421f0e78e1023a",
     "sea_ice_climatology": "18c8e6285ac3805277664ea89acec65e09b8bc6826acdb7dbe5ee2ef3ac5eb41"
   }
 }
