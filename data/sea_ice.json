@@ -143467,5 +143467,32 @@
     "extent": 6.745,
     "climatology_1981_2010": 8.416,
     "anomaly": -1.671
+  },
+  {
+    "date": "2026-12-25",
+    "year": 2026,
+    "month": 12,
+    "day": 25,
+    "extent": 6.594,
+    "climatology_1981_2010": 8.224,
+    "anomaly": -1.63
+  },
+  {
+    "date": "2026-12-26",
+    "year": 2026,
+    "month": 12,
+    "day": 26,
+    "extent": 6.462,
+    "climatology_1981_2010": 8.018,
+    "anomaly": -1.556
+  },
+  {
+    "date": "2026-12-27",
+    "year": 2026,
+    "month": 12,
+    "day": 27,
+    "extent": 6.33,
+    "climatology_1981_2010": 7.811,
+    "anomaly": -1.481
   }
 ]
