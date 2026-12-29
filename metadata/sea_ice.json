@@ -43,7 +43,7 @@
     "anomaly": -1.481
   },
   "number_of_records": 15944,
-  "retrieved_utc": "2026-12-28T11:41:13.585328+00:00",
+  "retrieved_utc": "2026-12-29T11:11:19.355092+00:00",
   "source_sha256": {
     "sea_ice": "af56df056a928c083f65ed279acae7251159b317fe54cdee5ae92d59b0fc28ca",
     "sea_ice_climatology": "18c8e6285ac3805277664ea89acec65e09b8bc6826acdb7dbe5ee2ef3ac5eb41"
