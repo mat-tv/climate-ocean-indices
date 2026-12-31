@@ -31,19 +31,19 @@
     "amplitude": 0.14323
   },
   "last_record": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "hour_utc": 0,
-    "romi_pc1": -0.81637,
-    "romi_pc2": -0.16866,
-    "phase_space_x": -0.16866,
-    "phase_space_y": 0.81637,
+    "romi_pc1": -0.83307,
+    "romi_pc2": -0.17028,
+    "phase_space_x": -0.17028,
+    "phase_space_y": 0.83307,
     "phase": 7,
-    "amplitude": 0.83361
+    "amplitude": 0.85029
   },
-  "number_of_records": 13143,
+  "number_of_records": 13144,
   "missing_calendar_days": 0,
   "missing_value_count": 0,
   "missing_value_dates": [],
-  "retrieved_utc": "2026-12-30T10:51:36.184537+00:00",
-  "source_sha256": "e92b4f0d3e553242acd81784cba4d491ffd3581de15380fbeccb280f35589965"
+  "retrieved_utc": "2026-12-31T11:07:43.339046+00:00",
+  "source_sha256": "0f35b9d808777268958370d1bdae5d38a24412aa1df2cf43fd9357d907f1d3e2"
 }
